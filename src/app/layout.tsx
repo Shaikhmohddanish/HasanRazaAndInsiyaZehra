@@ -47,11 +47,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_SITE_URL || "https://invitation-hasan-insiya.vercel.app"
   ),
-  title: "Insiya Zehra & Sayyed Hasan Raza — Walima Invitation",
+  title: "Sayyed Hasan Raza & Insiya Zehra — Walima Invitation",
   description:
     "A wedding invitation for the Walima on Friday, 15 January 2027 in Malwani, Malad West, Mumbai, Maharashtra.",
   openGraph: {
-    title: "Insiya Zehra & Sayyed Hasan Raza — Walima Invitation",
+    title: "Sayyed Hasan Raza & Insiya Zehra — Walima Invitation",
     description:
       "A wedding invitation for the Walima on Friday, 15 January 2027 in Malwani, Malad West, Mumbai, Maharashtra.",
     images: [
@@ -59,14 +59,14 @@ export const metadata: Metadata = {
         url: "/images/wedding-artwork.png",
         width: 1200,
         height: 800,
-        alt: "Walima Invitation - Insiya Zehra & Sayyed Hasan Raza",
+        alt: "Walima Invitation - Sayyed Hasan Raza & Insiya Zehra",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Insiya Zehra & Sayyed Hasan Raza — Walima Invitation",
+    title: "Sayyed Hasan Raza & Insiya Zehra — Walima Invitation",
     description:
       "Walima: 15 January 2027 | 8:00 PM to 12:00 AM | Malwani, Malad West, Mumbai",
     images: ["/images/wedding-artwork.png"],

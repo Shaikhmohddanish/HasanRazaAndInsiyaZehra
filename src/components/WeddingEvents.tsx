@@ -29,7 +29,7 @@ export function WeddingEvents() {
     const dates = "20270115T143000Z/20270115T183000Z";
 
     const title = encodeURIComponent(
-      `${event.name} — Insiya Zehra & Sayyed Hasan Raza`
+      `${event.name} — Sayyed Hasan Raza & Insiya Zehra`
     );
     const details = encodeURIComponent(
       `${event.name}\nDate: ${event.date}\nTime: ${event.time}\n${

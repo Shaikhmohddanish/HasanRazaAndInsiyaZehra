@@ -51,7 +51,7 @@ export function WeddingHero({ onOpenVideo }: WeddingHeroProps) {
         {/* Couple Names — Editorial Luxury Presentation */}
         <div className="my-4 space-y-1 sm:space-y-2">
           <h1 className="font-display text-3xl sm:text-5xl md:text-6xl text-[#243A2D] font-bold tracking-tight">
-            {weddingData.bride.fullName}
+            {weddingData.groom.fullName}
           </h1>
 
           <div className="flex items-center justify-center gap-3">
@@ -63,7 +63,7 @@ export function WeddingHero({ onOpenVideo }: WeddingHeroProps) {
           </div>
 
           <h2 className="font-display text-3xl sm:text-5xl md:text-6xl text-[#243A2D] font-bold tracking-tight">
-            {weddingData.groom.fullName}
+            {weddingData.bride.fullName}
           </h2>
         </div>
 
@@ -74,7 +74,7 @@ export function WeddingHero({ onOpenVideo }: WeddingHeroProps) {
             <div className="relative rounded-2xl overflow-hidden border border-[#B58B35]/50 bg-white aspect-[3/2] shadow-inner">
               <Image
                 src="/images/wedding-artwork.png"
-                alt="Insiya Zehra & Sayyed Hasan Raza Walima Invitation Artwork"
+                alt="Sayyed Hasan Raza & Insiya Zehra Walima Invitation Artwork"
                 fill
                 priority
                 sizes="(max-width: 640px) 90vw, (max-width: 1024px) 500px, 600px"

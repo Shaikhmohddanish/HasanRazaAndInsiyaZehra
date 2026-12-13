@@ -161,9 +161,9 @@ export const weddingData: WeddingData = {
       "With Best Compliments: Sayyed Mehndi Raza, Wasi Raza & Mohammed Raza",
   },
   shareDetails: {
-    title: "Walima Invitation — Insiya Zehra & Sayyed Hasan Raza",
+    title: "Walima Invitation — Sayyed Hasan Raza & Insiya Zehra",
     messageText:
-      "Walima Invitation — Insiya Zehra & Sayyed Hasan Raza\n\nWalima: Friday, 15 January 2027, 8:00 PM to 12:00 AM, Nadir Mandap Decorator, Hall No 1, Opp. Best Quarter, Behind Samna Nagar, Near Bus Depot Gate No 8, Malwani, Malad West, Mumbai.\n\nWe warmly invite you to join us and bless the couple.",
+      "Walima Invitation — Sayyed Hasan Raza & Insiya Zehra\n\nWalima: Friday, 15 January 2027, 8:00 PM to 12:00 AM, Nadir Mandap Decorator, Hall No 1, Opp. Best Quarter, Behind Samna Nagar, Near Bus Depot Gate No 8, Malwani, Malad West, Mumbai.\n\nWe warmly invite you to join us and bless the couple.",
   },
   qrCode: {
     imageSrc: "/images/invitation-qr.png",

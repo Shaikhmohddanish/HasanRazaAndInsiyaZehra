@@ -250,7 +250,7 @@ export function ScratchToReveal() {
         </div>
 
         <p className="font-serif italic text-xs sm:text-sm text-[#4E4437] mb-7 max-w-xs sm:max-w-md">
-          Gently scratch or swipe the sparkling sage heart to uncover the bride &amp; groom
+          Gently scratch or swipe the sparkling sage heart to uncover the groom &amp; bride
         </p>
 
         {/* Scratch Card Heart Wrapper with SVG outline and drop shadow */}
@@ -289,9 +289,9 @@ export function ScratchToReveal() {
                   The Blessed Couple
                 </span>
 
-                {/* Bride's Name */}
+                {/* Groom's Name */}
                 <h3 className="font-display text-2xl sm:text-3xl font-bold text-[#1E3025] tracking-tight leading-none">
-                  Insiya
+                  Hasan
                 </h3>
 
                 {/* Elegant Ampersand Divider */}
@@ -301,9 +301,9 @@ export function ScratchToReveal() {
                   <span className="h-[1px] w-8 bg-[#B58B35]/50" />
                 </div>
 
-                {/* Groom's Name */}
+                {/* Bride's Name */}
                 <h4 className="font-display text-2xl sm:text-3xl font-bold text-[#1E3025] tracking-tight leading-none">
-                  Hasan
+                  Insiya
                 </h4>
 
                 {/* Dates & City */}
@@ -339,7 +339,7 @@ export function ScratchToReveal() {
               <Hand className="w-3.5 h-3.5 text-[#586F5C] animate-bounce" />
               <span>
                 {hasScratched
-                  ? "Keep scratching to uncover the bride & groom!"
+                  ? "Keep scratching to uncover the groom & bride!"
                   : "Swipe or drag across the glitter heart"}
               </span>
             </div>
@@ -347,7 +347,7 @@ export function ScratchToReveal() {
             <div className="flex flex-col items-center gap-2 animate-fade-in">
               <div className="inline-flex items-center gap-2 text-xs font-serif font-bold text-[#1E3025] bg-[#E8DEC8] px-4 py-1.5 rounded-full border border-[#B58B35]/60 shadow-xs">
                 <Sparkles className="w-3.5 h-3.5 text-[#B58B35]" />
-                <span>Insiya &amp; Hasan</span>
+                <span>Hasan &amp; Insiya</span>
               </div>
               <button
                 type="button"
